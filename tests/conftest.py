@@ -1,0 +1,12 @@
+import os
+os.environ["META_WEBHOOK_VERIFY_TOKEN"] = "verify-test"
+os.environ["META_BRIDGE_INTERNAL_API_KEY"] = "internal-test"
+os.environ["META_APP_SECRET"] = "example-secret"
+os.environ["META_PAGE_CONTEXTS"] = "healthcare,civic"
+os.environ["META_PAGE_ID_HEALTHCARE"] = "page-healthcare"
+os.environ["META_PAGE_TOKEN_HEALTHCARE"] = "token-healthcare"
+os.environ["META_PAGE_NAME_HEALTHCARE"] = "Example Health Services"
+os.environ["META_PAGE_ID_CIVIC"] = "page-civic"
+os.environ["META_PAGE_TOKEN_CIVIC"] = "token-civic"
+os.environ["META_PAGE_NAME_CIVIC"] = "Example Civic Page"
+os.environ["META_BRIDGE_DATABASE_URL"] = "sqlite://"
