@@ -1,3 +1,12 @@
+---
+license: mit
+tags:
+  - openclaw
+  - sidecar
+  - meta
+  - fastapi
+---
+
 # OpenClaw Meta Bridge
 
 FastAPI sidecar for Meta Page and Messenger workflows. It normalizes Meta webhooks, stores inbound events and drafts, exposes approval-gated tools, and keeps public sends behind explicit human approval.
